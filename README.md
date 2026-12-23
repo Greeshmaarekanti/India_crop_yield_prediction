@@ -137,6 +137,7 @@ pip install -r requirements.txt
 
 ```bash
 streamlit run app.py
+URL: https://india-crop-yield-prediction.streamlit.app/
 ```
 
 ## 🚀 Future Enhancements
